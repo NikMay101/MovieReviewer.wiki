@@ -1,9 +1,9 @@
-Task|Completion Date
+| Task | Completion Date |
 --------------------
-Create "Movie" Object (Entity, DTO, etc) | TBD
+| Create "Movie" Object (Entity, DTO, etc) | TBD |
 --------------------
-Create "Review" Object (Entity, DTO, etc) | TBD
+| Create "Review" Object (Entity, DTO, etc) | TBD |
 --------------------
-Create Roles | TBD
+| Create Roles | TBD |
 --------------------
-Create Users | TBD
+| Create Users | TBD |
