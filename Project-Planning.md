@@ -1,6 +1,10 @@
 | Task | Completion Date |
 | ------------------------------------------------ | ----------- |
-| Create "Movie" Object (Entity, DTO, etc) | TBD |
-| Create "Review" Object (Entity, DTO, etc) | TBD |
-| Create Roles | TBD |
-| Create Users | TBD |
+| Implement "Movie" Object (Entity, DTO, etc) | TBD |
+| Implement "Review" Object (Entity, DTO, etc) | TBD |
+| Implement Roles | TBD |
+| Implement Users | TBD |
+| Test "Movie" Object | TBD |
+| Test "Review" Object | TBD |
+| Test Roles | TBD |
+| Test Users | TBD |
